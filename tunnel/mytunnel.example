@@ -1,0 +1,10 @@
+[Interface]
+PrivateKey = <your-key>
+Address = 10.10.0.2/32
+DNS = 8.8.8.8,1.1.1.1,77.88.8.1,208.67.220.220
+
+[Peer]
+PublicKey = <your-key>
+Endpoint = <ip-number>:51820
+AllowedIPs = 0.0.0.0/1, 128.0.0.0/1
+PersistentKeepalive = 25
